@@ -24,17 +24,6 @@
 - **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext/pull/1139)**: fixed an edge case in the delete-all command
 - **[solana-agent-scanner](https://github.com/zaikofufu/solana-agent-scanner/pull/1)**: reported a command-injection flaw and a prompt-injection flaw, with recommended fixes
 
-### Security research
-
-Audit contests and bug bounties on Code4rena, Sherlock, Cantina and Immunefi, across EVM, Solana/Anchor, Soroban and Hedera.
-
-### Toolbox
-
-**Languages:** C++ · Rust · Go · Python · TypeScript · Solidity  
-**Web3:** Foundry · Anchor · Slither · Mythril · cargo-audit  
-**Backend and infra:** FastAPI · NestJS · Next.js · Supabase · GitHub Actions  
-**Data:** NumPy · LightGBM
-
 ### Get in touch
 
 Open to collaborating on low-latency systems, security research and Solana projects. Reach me on [X](https://x.com/IshantP38294), or open an issue on any of my repos.
