@@ -1,0 +1,28 @@
+{
+  "joined": "2024-11-14",
+  "merged_prs": 26,
+  "projects": 21,
+  "own_repos": 29,
+  "commits": 661,
+  "languages": {
+    "Python": 2154592,
+    "TypeScript": 1367408,
+    "JavaScript": 706201,
+    "Rust": 241737,
+    "HTML": 203563,
+    "CSS": 184154,
+    "Dart": 181701,
+    "C++": 94700,
+    "Solidity": 85905,
+    "Shell": 23672,
+    "Makefile": 13023,
+    "PHP": 5625,
+    "CMake": 3167,
+    "Tape": 2780,
+    "Dockerfile": 2181,
+    "Swift": 1411,
+    "Kotlin": 714,
+    "Batchfile": 324,
+    "Objective-C": 38
+  }
+}

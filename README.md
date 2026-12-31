@@ -1,10 +1,8 @@
-# Ishant Panchal
-
-**Systems engineer and Web3 security researcher.** I build low-latency trading infrastructure and the tooling that lets autonomous agents transact on-chain safely.
-
-Engineering student at K. J. Somaiya College of Engineering, Mumbai.
-
----
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/Ishant5436/Ishant5436/main/card/phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ishant5436/Ishant5436/main/card/dark.svg">
+  <img alt="Ishant Panchal, systems engineer and Web3 security researcher in Mumbai, India. Engineering student at K. J. Somaiya College of Engineering. I build low-latency trading infrastructure and the tooling that lets autonomous agents transact on-chain safely." src="https://raw.githubusercontent.com/Ishant5436/Ishant5436/main/card/light.svg" width="100%">
+</picture>
 
 ### Selected projects
 
