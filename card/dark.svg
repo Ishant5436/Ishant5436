@@ -61,7 +61,7 @@
 <text x="532" y="246" fill="#e6edf3" font-size="14" text-anchor="end" font-weight="400">29</text>
 <path d="M376.12 242.5H506.64" stroke="#3d444d" stroke-width="1.5" stroke-dasharray="1.5 5"/>
 <text x="556" y="246" fill="#7fe0cf" font-size="14" text-anchor="start" font-weight="400">Commits</text>
-<text x="798" y="246" fill="#e6edf3" font-size="14" text-anchor="end" font-weight="400">661</text>
+<text x="798" y="246" fill="#e6edf3" font-size="14" text-anchor="end" font-weight="400">662</text>
 <path d="M624.76 242.5H763.96" stroke="#3d444d" stroke-width="1.5" stroke-dasharray="1.5 5"/>
 <text x="0" y="300" fill="#7fe0cf" font-size="13" text-anchor="start" font-weight="700">$</text>
 <text x="15" y="300" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">whoami</text>
@@ -112,17 +112,17 @@
 <text x="15" y="486" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">ls languages/</text>
 <text x="798" y="486" fill="#9198a1" font-size="11.5" text-anchor="end" font-weight="400">share of code in my own public repos</text>
 <clipPath id="bar"><rect x="0" y="500" width="798" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">
-<rect x="0.00" y="500" width="350.46" height="8" fill="#338ced"/>
-<rect x="352.46" y="500" width="222.42" height="8" fill="#e76624"/>
-<rect x="576.88" y="500" width="114.87" height="8" fill="#00a888"/>
-<rect x="693.75" y="500" width="39.32" height="8" fill="#d28e05"/>
-<rect x="735.07" y="500" width="29.56" height="8" fill="#e24d8b"/>
-<rect x="766.62" y="500" width="15.40" height="8" fill="#0aac23"/>
-<rect x="784.03" y="500" width="13.97" height="8" fill="#9887ef"/>
+<rect x="0.00" y="500" width="351.75" height="8" fill="#338ced"/>
+<rect x="353.75" y="500" width="221.76" height="8" fill="#e76624"/>
+<rect x="577.51" y="500" width="114.53" height="8" fill="#00a888"/>
+<rect x="694.04" y="500" width="39.20" height="8" fill="#d28e05"/>
+<rect x="735.24" y="500" width="29.47" height="8" fill="#e24d8b"/>
+<rect x="766.71" y="500" width="15.36" height="8" fill="#0aac23"/>
+<rect x="784.07" y="500" width="13.93" height="8" fill="#9887ef"/>
 </g>
 <circle cx="4" cy="525.5" r="4" fill="#338ced"/><text x="15" y="530" font-size="13" fill="#e6edf3">Python <tspan fill="#9198a1">44%</tspan></text>
 <circle cx="203.5" cy="525.5" r="4" fill="#e76624"/><text x="214.5" y="530" font-size="13" fill="#e6edf3">TypeScript <tspan fill="#9198a1">28%</tspan></text>
-<circle cx="403" cy="525.5" r="4" fill="#00a888"/><text x="414" y="530" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#9198a1">15%</tspan></text>
+<circle cx="403" cy="525.5" r="4" fill="#00a888"/><text x="414" y="530" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#9198a1">14%</tspan></text>
 <circle cx="602.5" cy="525.5" r="4" fill="#d28e05"/><text x="613.5" y="530" font-size="13" fill="#e6edf3">Rust <tspan fill="#9198a1">5%</tspan></text>
 <circle cx="4" cy="547.5" r="4" fill="#e24d8b"/><text x="15" y="552" font-size="13" fill="#e6edf3">Dart <tspan fill="#9198a1">4%</tspan></text>
 <circle cx="203.5" cy="547.5" r="4" fill="#0aac23"/><text x="214.5" y="552" font-size="13" fill="#e6edf3">C++ <tspan fill="#9198a1">2%</tspan></text>
